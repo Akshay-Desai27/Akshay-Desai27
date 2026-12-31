@@ -10,6 +10,9 @@
 | [Darja Fashion](https://darjafashion.com) | Freelance project |
 | [The Programmers Academy](https://www.theprogrammersacademy.com/) | Freelance project |
 
+## My own filter, map and reduce
+I wrote my own versions of Python's `filter`, `map` and `reduce` (`filterX`, `mapX`, `reduceX`) to understand how they work internally. [See the code](https://github.com/Akshay-Desai27/Marvellous-Infosystems#my-own-filter-map-and-reduce).
+
 ## Tech stack
 **Web:** JavaScript, TypeScript, React, React Native, Node.js, Express, PHP, CodeIgniter
 
